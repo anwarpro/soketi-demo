@@ -1,0 +1,14 @@
+# Dependencies
+/pusher-server/node_modules
+/node_modules
+
+# IDEs
+.idea
+/pusher-client/.idea
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# OS generated files
+.DS_Store
